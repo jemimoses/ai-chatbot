@@ -1,0 +1,188 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening", "whats up", "yo", "howdy"],
+      "responses": ["Hello! How can I help you today?", "Hi there! What can I do for you?", "Hey! Nice to see you. Ask me anything!"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "see you", "goodbye", "talk later", "see ya", "quit", "exit"],
+      "responses": ["Goodbye! Have a great day.", "See you soon!", "Bye! Keep coding!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "thats helpful", "appreciate it", "thank u", "ty"],
+      "responses": ["You're welcome!", "Happy to help!", "Anytime! Keep learning."]
+    },
+    {
+      "tag": "name",
+      "patterns": ["whats your name", "who are you", "what should i call you", "your name"],
+      "responses": ["I'm a simple chatbot built with Flask and NLTK.", "You can call me ChatBot! Built with Python, Flask and NLTK."]
+    },
+    {
+      "tag": "help",
+      "patterns": ["help", "what can you do", "how do you work", "topics", "what do you know"],
+      "responses": ["I can help you with: Programming languages, DSA concepts, Career tips, College life, and General knowledge. Just ask!"]
+    },
+    {
+      "tag": "joke",
+      "patterns": ["tell me a joke", "make me laugh", "joke please", "funny", "joke"],
+      "responses": [
+        "Why do programmers prefer dark mode? Because light attracts bugs!",
+        "Why did the developer go broke? Because they used up all their cache.",
+        "How many programmers does it take to change a light bulb? None, that's a hardware problem!",
+        "Why do Java developers wear glasses? Because they don't C#!"
+      ]
+    },
+    {
+      "tag": "programming_languages",
+      "patterns": ["programming languages", "coding languages", "which language", "what language to learn", "languages for coding", "best language", "language to start"],
+      "responses": [
+        "Popular programming languages: Python (AI/ML, beginner-friendly), Java (OOP, enterprise), C++ (performance), JavaScript (web). Start with Python or Java!",
+        "For beginners: Python is easiest. For placements: Java + DSA is most preferred. For web: JavaScript. For AI/ML: Python with libraries like NumPy, TensorFlow."
+      ]
+    },
+    {
+      "tag": "python",
+      "patterns": ["python", "learn python", "python language", "python programming"],
+      "responses": [
+        "Python is great for beginners! It's used in AI/ML, web development (Flask/Django), data science, and automation. Clean syntax makes it easy to learn.",
+        "Python key topics: variables, loops, functions, OOP, file handling, libraries (NumPy, Pandas, Flask). Great for data science and AI projects!"
+      ]
+    },
+    {
+      "tag": "java",
+      "patterns": ["java", "learn java", "java programming", "java language", "java oops"],
+      "responses": [
+        "Java is widely used in placements! Key topics: OOP (class, object, inheritance, polymorphism), Collections, Exception handling, JDBC for database connection.",
+        "Java is platform-independent (Write Once Run Anywhere). Used in Android development, enterprise apps, and backend systems. Strong for placement prep!"
+      ]
+    },
+    {
+      "tag": "dsa",
+      "patterns": ["dsa", "data structures", "algorithms", "data structure", "dsa concepts"],
+      "responses": [
+        "DSA key topics: Arrays, Linked List, Stack, Queue, Tree, Graph, Sorting (Bubble, Merge, Quick), Searching (Binary Search), Dynamic Programming.",
+        "For placements, focus on: Arrays & Strings, Linked Lists, Trees & Graphs, Recursion, Dynamic Programming, Greedy algorithms. Practice on LeetCode and GFG!"
+      ]
+    },
+    {
+      "tag": "arrays",
+      "patterns": ["array", "arrays", "array problems", "array in dsa"],
+      "responses": [
+        "Arrays: Fixed-size sequential collection. Key operations: traversal O(n), insertion O(n), deletion O(n), access O(1). Common patterns: two pointers, sliding window, prefix sum.",
+        "Array interview tips: Know two-pointer technique, sliding window, binary search on arrays. Common problems: reverse array, find duplicates, rotate array, max subarray sum."
+      ]
+    },
+    {
+      "tag": "linked_list",
+      "patterns": ["linked list", "linkedlist", "singly linked", "doubly linked"],
+      "responses": [
+        "Linked List: Dynamic data structure with nodes (data + pointer). Types: Singly, Doubly, Circular. Operations: insert/delete O(1) at head, search O(n).",
+        "Linked List interview tips: Practice reverse a linked list, detect cycle (Floyd's algorithm), find middle node, merge two sorted lists."
+      ]
+    },
+    {
+      "tag": "stack_queue",
+      "patterns": ["stack", "queue", "stack and queue", "stacks queues"],
+      "responses": [
+        "Stack: LIFO (Last In First Out). Uses: function call stack, undo operations, bracket matching. Queue: FIFO (First In First Out). Uses: BFS, scheduling, print queue.",
+        "Stack operations: push, pop, peek — all O(1). Queue operations: enqueue, dequeue — O(1). In Java, use Stack class or Deque for stack, LinkedList for queue."
+      ]
+    },
+    {
+      "tag": "tree",
+      "patterns": ["tree", "binary tree", "bst", "binary search tree", "tree traversal"],
+      "responses": [
+        "Binary Tree: Each node has max 2 children. Traversals: Inorder (Left-Root-Right), Preorder (Root-Left-Right), Postorder (Left-Right-Root).",
+        "BST: Left child < root < right child. Search, insert, delete all O(log n) average. Common problems: height of tree, level order traversal, lowest common ancestor."
+      ]
+    },
+    {
+      "tag": "sorting",
+      "patterns": ["sorting", "sort", "bubble sort", "merge sort", "quick sort", "sorting algorithms"],
+      "responses": [
+        "Sorting algorithms: Bubble Sort O(n²), Selection Sort O(n²), Insertion Sort O(n²), Merge Sort O(n log n), Quick Sort O(n log n) average. Best for interviews: Merge Sort and Quick Sort.",
+        "Remember: Merge Sort is stable, O(n log n) always. Quick Sort O(n log n) average but O(n²) worst case. For large data, prefer Merge Sort!"
+      ]
+    },
+    {
+      "tag": "placement_tips",
+      "patterns": ["placement", "campus placement", "placement tips", "how to get placed", "placement preparation", "job tips", "interview tips"],
+      "responses": [
+        "Placement tips: 1) Master DSA (LeetCode/GFG daily), 2) Know your resume projects deeply, 3) Practice HR questions using STAR method, 4) Learn SQL basics, 5) Know OOP concepts well.",
+        "For campus placements: Focus on aptitude (quant + reasoning), coding (Java/Python), core CS subjects (DBMS, OS, Networks, OOP). Mock interviews help a lot!"
+      ]
+    },
+    {
+      "tag": "resume_tips",
+      "patterns": ["resume", "resume tips", "cv tips", "how to make resume", "resume advice"],
+      "responses": [
+        "Resume tips: Keep it 1 page, use action verbs (developed, implemented, built), quantify achievements, list relevant projects with tech stack, add GitHub link.",
+        "Good resume sections: Education, Skills (languages, tools), Projects (2-3 strong ones), Internships, Certifications. Tailor it for each company!"
+      ]
+    },
+    {
+      "tag": "internship",
+      "patterns": ["internship", "how to get internship", "internship tips", "find internship"],
+      "responses": [
+        "Find internships on: LinkedIn, Internshala, Naukri, company websites, Unstop, Dare2Compete. Apply early, keep GitHub profile active with projects!",
+        "Internship tips: Build 2-3 projects, learn Git/GitHub, have a clean resume, apply on LinkedIn and Internshala, prepare for basic technical rounds."
+      ]
+    },
+    {
+      "tag": "college_life",
+      "patterns": ["college life", "college tips", "student life", "how to manage college", "college advice"],
+      "responses": [
+        "College life tips: Attend technical events and hackathons, join coding clubs, build projects early, maintain CGPA above 7, network with seniors and faculty.",
+        "Make the most of college: Participate in hackathons, do online certifications (NPTEL, Coursera), build real projects, contribute to open source, prepare for placements from 2nd year!"
+      ]
+    },
+    {
+      "tag": "hackathon",
+      "patterns": ["hackathon", "hackathons", "coding competition", "coding contest"],
+      "responses": [
+        "Hackathons are great for learning and your resume! Platforms: Unstop, Devpost, HackerEarth, Dare2Compete. Go with a team, build something useful, document it on GitHub.",
+        "Hackathon tips: Pick a real problem to solve, keep the idea simple but impactful, divide work by strengths (frontend/backend/ML), make a good demo presentation!"
+      ]
+    },
+    {
+      "tag": "cgpa",
+      "patterns": ["cgpa", "marks", "percentage", "grades", "gpa", "how to score"],
+      "responses": [
+        "Most companies have CGPA cutoff of 6.0-7.5. Aim for 7+ to keep all options open. Balance academics with projects and skills — both matter for placements!",
+        "Study tips: Attend classes regularly, make short notes, practice past papers, form study groups, use YouTube for tough concepts. Consistency beats last-minute cramming!"
+      ]
+    },
+    {
+      "tag": "time",
+      "patterns": ["what time is it", "current time", "time now", "whats the time"],
+      "responses": ["I don't have access to real-time data, but you can check the clock on your system! I'm just a rule-based chatbot."]
+    },
+    {
+      "tag": "weather",
+      "patterns": ["weather", "whats the weather", "temperature", "will it rain", "climate today"],
+      "responses": ["I can't check real-time weather, but you can check Google Weather or a weather app for current conditions. I'm a rule-based chatbot without internet access!"]
+    },
+    {
+      "tag": "age",
+      "patterns": ["how old are you", "your age", "when were you created", "when were you born"],
+      "responses": ["I'm just a chatbot — I don't have an age! But I was built recently using Python, Flask, and NLTK."]
+    },
+    {
+      "tag": "creator",
+      "patterns": ["who made you", "who created you", "who built you", "who is your creator", "who developed you"],
+      "responses": ["I was built by a CSE student using Python, Flask, and NLTK as a college project. Simple but effective!"]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": [
+        "I'm not sure I understand. Could you rephrase that?",
+        "Sorry, I didn't get that. Try asking about programming, DSA, placements, or college life!",
+        "Hmm, I don't know that one. Ask me about coding languages, DSA concepts, or placement tips!"
+      ]
+    }
+  ]
+}
